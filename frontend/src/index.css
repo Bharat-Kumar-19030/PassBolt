@@ -1,0 +1,25 @@
+@import "tailwindcss";
+  .plus-draw path,
+  .plus-draw circle {
+    stroke-dasharray: 1050;
+    stroke-dashoffset: 1050;
+    transition: stroke-dashoffset 2s linear;
+  }
+
+  /* When hovered, animate continuously */
+  .plus-draw:hover path,
+  .plus-draw:hover circle {
+    animation: draw 2s linear infinite;
+  }
+
+  @keyframes draw {
+    0% {
+      stroke-dashoffset: 1050;
+    }
+    50% {
+      stroke-dashoffset: 0;
+    }
+    100% {
+      stroke-dashoffset: 1050;
+    }
+  }
